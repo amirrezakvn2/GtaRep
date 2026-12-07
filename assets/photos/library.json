@@ -153,5 +153,62 @@
   "title": "File:Roots of the mangrove swamp.jpg",
   "license": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File%3ARoots_of_the_mangrove_swamp.jpg"
+ },
+ {
+  "file": "assets/photos/keyboard-dark.jpg",
+  "tags": [
+   "pc",
+   "tech",
+   "gaming",
+   "dark"
+  ],
+  "title": "Keyboard 0023",
+  "license": "Unsplash License",
+  "author": "shri",
+  "page": "https://unsplash.com/photos/a-close-up-of-a-black-electronic-device-on-a-table-3Ozm5eOVq_M",
+  "source": "unsplash"
+ },
+ {
+  "file": "assets/photos/palms-pink-teal-sky.jpg",
+  "tags": [
+   "palms",
+   "sunset",
+   "hype",
+   "day"
+  ],
+  "title": "Palm trees against pink cloudy sky",
+  "license": "Unsplash License",
+  "author": "Roberto Nickson",
+  "page": "https://unsplash.com/photos/palm-trees-against-pink-cloudy-sky-wbIw84HTI8w",
+  "source": "unsplash"
+ },
+ {
+  "file": "assets/photos/snow-palm-beach.jpg",
+  "tags": [
+   "snow",
+   "weather",
+   "beach",
+   "palms"
+  ],
+  "title": "Snowy bicycles on beach",
+  "license": "Unsplash License",
+  "author": "Esra Afsar",
+  "page": "https://unsplash.com/photos/snowy-yellow-bicycles-on-beach-in-buyukcekmece-hfME3EqAvRc",
+  "source": "unsplash"
+ },
+ {
+  "file": "assets/photos/miami-causeway-night.jpg",
+  "tags": [
+   "night",
+   "miami",
+   "driving",
+   "city",
+   "future"
+  ],
+  "title": "MacArthur Causeway in Miami",
+  "license": "Unsplash License",
+  "author": "TROY ALLEN",
+  "page": "https://unsplash.com/photos/nighttime-traffic-flows-across-a-city-bridge-MaMf54rc1JA",
+  "source": "unsplash"
  }
 ]
