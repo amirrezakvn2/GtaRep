@@ -11,9 +11,12 @@ spec.json:
     {"tag": "CONFIRMED", "title": "Hook title, under 8 words", "body": "Up to ~30 words."},
     {"big": "19", "title": "DAYS IN VICE CITY", "body": "..."},
     {"tag": "REPORTED", "title": "PS5 vs Xbox", "chart": {"unit": "%", "items": [["PS5", 74], ["Xbox", 26]]}},
+    {"tag": "TIP", "title": "...", "body": "...", "photo": "/abs/path/photo.jpg"},
     {"title": "Follow for more GTA 6 news", "body": "Stay simple."}
   ]
 }
+"photo" (optional, any slide): full-screen photo background with a slow zoom, from tools/photos.py
+(public domain / CC0 only, generic scenes, checked by eye: no people, logos, GTA art or screenshots).
 Tags: CONFIRMED, RUMOR, LEAK, VIRAL, REPORTED, TIP, MEME. No emoji on slides (the font has none).
 
 Outputs in OUT_DIR: reel.mp4, cover.jpg (first slide still), slide_NN.jpg.
@@ -276,6 +279,35 @@ def text_layer(slide, handle, index, total):
     return layer
 
 
+def photo_base(path):
+    """Cover-crop a photo to a slightly larger canvas (for slow zoom), tint it neon, darken for text."""
+    im = Image.open(path).convert("RGB")
+    bw, bh = int(W * 1.12), int(H * 1.12)
+    scale = max(bw / im.width, bh / im.height)
+    im = im.resize((int(im.width * scale) + 1, int(im.height * scale) + 1), Image.LANCZOS)
+    left, top = (im.width - bw) // 2, (im.height - bh) // 2
+    im = im.crop((left, top, left + bw, top + bh))
+    tint = Image.new("RGB", im.size, (110, 20, 140))
+    im = Image.blend(im, tint, 0.22)
+    shade = Image.new("L", im.size)
+    sd = ImageDraw.Draw(shade)
+    for y in range(bh):
+        # darker at top and bottom where the text and handle sit
+        t = y / bh
+        v = int(150 * max(0.0, 1 - t / 0.55) + 170 * max(0.0, (t - 0.75) / 0.25))
+        sd.line([(0, y), (bw, y)], fill=min(200, v))
+    im.paste((8, 0, 20), mask=shade)
+    return im
+
+
+def photo_frame(base, progress):
+    """Ken Burns: zoom from 1.12x to 1.0x across the slide."""
+    z = 1.0 + 0.12 * (1 - progress)
+    cw, ch = int(W * z), int(H * z)
+    left, top = (base.width - cw) // 2, (base.height - ch) // 2
+    return base.crop((left, top, left + cw, top + ch)).resize((W, H), Image.BILINEAR).convert("RGBA")
+
+
 def ease(t):
     t = max(0.0, min(1.0, t))
     return 1 - (1 - t) ** 3
@@ -303,10 +335,12 @@ def render(spec_path, out_dir):
     sky = make_sky(seed)
     grids = [grid_frame(sky, i / 24).convert("RGBA") for i in range(24)]
     layers = [text_layer(s, handle, i, len(slides)) for i, s in enumerate(slides)]
+    photos = [photo_base(s["photo"]) if s.get("photo") else None for s in slides]
 
     # stills
     for i, layer in enumerate(layers):
-        still = Image.alpha_composite(grids[0], layer).convert("RGB")
+        bg0 = photo_frame(photos[i], 1.0) if photos[i] else grids[0]
+        still = Image.alpha_composite(bg0, layer).convert("RGB")
         still.save(os.path.join(out_dir, f"slide_{i + 1:02d}.jpg"), quality=92)
         if i == 0:
             still.save(os.path.join(out_dir, "cover.jpg"), quality=92)
@@ -322,7 +356,7 @@ def render(spec_path, out_dir):
         t = fi / FPS
         si = min(len(slides) - 1, int(t / slide_sec))
         local = t - si * slide_sec
-        bg = grids[fi % 24]
+        bg = photo_frame(photos[si], local / slide_sec) if photos[si] else grids[fi % 24]
         a = ease(local / 0.35)
         dy = int((1 - a) * 90)
         layer = layers[si]

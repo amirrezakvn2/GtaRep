@@ -40,6 +40,14 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
    2-4 content slides (a `big` day-number slide, `chart` slides with verified numbers, tagged news/tip slides),
    then the follow slide `{"title":"Follow for more GTA 6 news","body":"Stay simple."}`.
    No emoji on slides. Titles under ~8 words, bodies under ~30 words.
+   **Pictures:** give every slide except the follow slide a `"photo"` (absolute path). Pick from
+   `assets/photos/library.json` by tags that match the slide (driving tip → highway, money → night city, map or
+   nature → mangrove/keys, hype → palms/sunset). Don't use the same photo twice in one reel, and avoid the photos
+   used in the previous slot. To add a new photo: `python3 tools/photos.py "<generic query>" <scratch dir> --n 4`
+   (public domain / CC0 only), look at each one with Read, and keep only generic scenes with no people, no logos or
+   brand names, no signs or text, no GTA / Rockstar art or screenshots and nothing grim. Save a kept photo as
+   `assets/photos/<name>.jpg` (max 1600 px), add it to `library.json` with its tags, title, license and page, and
+   commit it with the media (do not delete library photos in the clean-up step).
    Run `python3 tools/render.py media/YYYY-MM-DD-<slot>/spec.json media/YYYY-MM-DD-<slot>/`.
    Look at one `slide_NN.jpg` with Read to check the text fits. Delete the `slide_NN.jpg` files before committing
    (keep `spec.json`, `reel.mp4`, `cover.jpg`).
