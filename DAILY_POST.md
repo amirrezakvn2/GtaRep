@@ -54,7 +54,10 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
      question, `Stay simple. 🌴✌️`, blank line, 8-12 hashtags).
 8. **Verify.** `mcp__Buffer__get_post` until the status is `sent` or `error` (check a few times over ~2 minutes).
    If it errors, report the error text; do not post twice.
-9. **Summary.** 2-4 lines: slot, topic, status, the Instagram link if Buffer returns one, and any problem.
+9. **Clean up.** Only after `get_post` shows status `sent` (never while `scheduled` or `sending`, and never after
+   `error`, so the files can be checked): `git rm -r media/YYYY-MM-DD-<slot>/`, commit "Remove posted media <date> <slot>"
+   and push. Instagram keeps its own copy once the post is sent, so the post is not affected.
+10. **Summary.** 2-4 lines: slot, topic, status, the Instagram link if Buffer returns one, and any problem.
 
 ## If something fails
 - Push or jsDelivr fails: do not post a silent image instead. Report it.
