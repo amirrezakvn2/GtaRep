@@ -1,6 +1,17 @@
-# Daily GTA post for Instagram @simple_gamer026 (through Buffer)
+# Daily GTA posts for Instagram @simple_gamer026 (through Buffer)
 
-The daily scheduled run follows this file. One post per day: a VIDEO reel with original music.
+The scheduled runs follow this file. Three posts per day, each a VIDEO reel with original music.
+
+## Slots (Europe/Rome; pick the slot nearest the current Rome hour)
+1. **12:47 — DAY N IN VICE CITY reel.** Hook slide, a `big` day-number slide, 1-2 NEW verified fun facts,
+   discoveries or news, then the follow slide.
+2. **19:47 — CHART reel.** Hook slide, 2-3 `chart` slides with numbers verified in this run (recent, last ~5 days,
+   surprising or controversial; polls name the host and vote count and say "self-selected poll" in the body;
+   legal or backlash topics give both sides), then the follow slide. Not enough verified numbers: make a shorter reel
+   or a news reel with one chart.
+3. **23:47 — TIPS & HINTS reel.** Hook slide, 3-5 NEW tips (beginner, money, hidden spots, driving, settings) from
+   reputable guides, tagged TIP, then the follow slide.
+A very fresh verified news item (last 1-2 hours, not covered yet) may lead any slot as the hook.
 
 ## Fixed IDs
 - Buffer organization: "My organization", `6b1451094c8fb267f2b6f928`
@@ -16,25 +27,24 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
 
 ## Steps
 1. **Don't double-post.** Call `mcp__Buffer__list_posts` (organizationId above, channelIds `[6b172ec65ead0a865d4cddc3]`,
-   status `["sent","scheduled","sending"]`, `dueAt` from today 00:00 to 23:59 Europe/Rome). If a post is already there
-   for today, stop and report it.
+   status `["sent","scheduled","sending"]`, `dueAt` from today 00:00 to 23:59 Europe/Rome). If a post already went out
+   within 3 hours before this slot's time (that is, this slot is already done), stop and report it.
 2. **Don't repeat topics.** List the last 30 sent posts on the channel (sort dueAt desc). The result is large, so
    read it from the saved file with python/jq and pull out only the captions. Every fact in today's post must be new.
 3. **Research.** GTA 6 came out on 19 Nov 2026: today is "DAY N IN VICE CITY", N = (today - 2026-11-19) + 1.
    Search the web for GTA 6 / Rockstar / Take-Two news from the last 24-48 hours (use several searches in one turn).
-   Pick the freshest verified item as the lead, and add 1-2 more new items: news, a chart with real numbers, or
-   reputable gameplay tips (money, hidden spots, beginner tips). If there is no real news, make a tips reel. Never invent.
+   Build the reel for this slot (see Slots). Never invent, and never repeat a fact used in an earlier slot today.
 4. **Hook.** Score the first slide title: `python3 <skill dir>/scripts/hookscore.py --hook "<title>"` and rewrite it
    if WEAK (up to 3 tries).
-5. **Render.** Write `media/YYYY-MM-DD/spec.json` (format in the docstring of `tools/render.py`): hook slide,
+5. **Render.** Write `media/YYYY-MM-DD-<slot>/spec.json` (slot = day, chart or tips) (format in the docstring of `tools/render.py`): hook slide,
    2-4 content slides (a `big` day-number slide, `chart` slides with verified numbers, tagged news/tip slides),
    then the follow slide `{"title":"Follow for more GTA 6 news","body":"Stay simple."}`.
    No emoji on slides. Titles under ~8 words, bodies under ~30 words.
-   Run `python3 tools/render.py media/YYYY-MM-DD/spec.json media/YYYY-MM-DD/`.
+   Run `python3 tools/render.py media/YYYY-MM-DD-<slot>/spec.json media/YYYY-MM-DD-<slot>/`.
    Look at one `slide_NN.jpg` with Read to check the text fits. Delete the `slide_NN.jpg` files before committing
    (keep `spec.json`, `reel.mp4`, `cover.jpg`).
-6. **Host.** Commit `media/YYYY-MM-DD/` and push to this session's branch. Take the commit SHA (`git rev-parse HEAD`) and
-   build `https://cdn.jsdelivr.net/gh/amirrezakvn2/gtarep@<SHA>/media/YYYY-MM-DD/reel.mp4` (and `cover.jpg`).
+6. **Host.** Commit `media/YYYY-MM-DD-<slot>/` and push to this session's branch. Take the commit SHA (`git rev-parse HEAD`) and
+   build `https://cdn.jsdelivr.net/gh/amirrezakvn2/gtarep@<SHA>/media/YYYY-MM-DD-<slot>/reel.mp4` (and `cover.jpg`).
    Check it with `curl -sI <url>`: it needs HTTP 200 and `content-type: video/mp4`. Retry for up to ~2 minutes if not.
 7. **Publish.** `mcp__Buffer__create_post` with:
    - `channelId` above, `schedulingType: "automatic"`, `mode: "shareNow"`
@@ -44,7 +54,7 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
      question, `Stay simple. 🌴✌️`, blank line, 8-12 hashtags).
 8. **Verify.** `mcp__Buffer__get_post` until the status is `sent` or `error` (check a few times over ~2 minutes).
    If it errors, report the error text; do not post twice.
-9. **Summary.** 2-4 lines: topic, status, the Instagram link if Buffer returns one, and any problem.
+9. **Summary.** 2-4 lines: slot, topic, status, the Instagram link if Buffer returns one, and any problem.
 
 ## If something fails
 - Push or jsDelivr fails: do not post a silent image instead. Report it.
