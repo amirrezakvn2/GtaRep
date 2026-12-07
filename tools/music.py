@@ -44,9 +44,9 @@ def lowpass(x, alpha):
 
 def lowpass_fast(x, alpha):
     # vectorised approximation: moving average of width ~1/alpha
-    w = max(1, int(1 / alpha))
+    w = max(1, min(int(1 / alpha), len(x)))
     k = np.ones(w) / w
-    return np.convolve(x, k, mode="same")
+    return np.convolve(x, k, mode="same")[: len(x)]
 
 
 def kick(n):
