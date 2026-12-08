@@ -60,7 +60,8 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
    Check it with `curl -sI <url>`: it needs HTTP 200 and `content-type: video/mp4`. Retry for up to ~2 minutes if not.
 7. **Publish.** `mcp__Buffer__create_post` with:
    - `channelId` above, `schedulingType: "automatic"`, `mode: "shareNow"`
-   - `assets: [{"video": {"url": "<reel url>"}}]`
+   - `assets: [{"video": {"url": "<reel url>", "metadata": {"thumbnailOffset": 1500}}}]`. The cover (thumbnail)
+     is always the FIRST slide: 1500 ms is inside slide 1, after its text has slid in.
    - `metadata: {"instagram": {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}}`
    - `text`: the Simple Steve caption (hook line, 2-5 short lines with labels, pineapple rating, one-word-answer
      question, `Stay simple. 🌴✌️`, blank line, 8-12 hashtags).
