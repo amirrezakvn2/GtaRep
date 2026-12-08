@@ -251,5 +251,48 @@
     "author": "Ezequiel Garrido",
     "page": "https://unsplash.com/photos/E_OVdx3dbnU",
     "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/miami-skyline-pink-sunset.jpg",
+    "tags": [
+      "skyline",
+      "miami",
+      "sunset",
+      "bright",
+      "hype"
+    ],
+    "title": "City skyline and causeway under a pink sunset",
+    "license": "Unsplash License",
+    "author": "Michael J. Vega",
+    "page": "https://unsplash.com/photos/5tJkAp-8ESc",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/pink-lifeguard-tower.jpg",
+    "tags": [
+      "beach",
+      "miami",
+      "day",
+      "calm"
+    ],
+    "title": "Pink lifeguard tower on the beach",
+    "license": "Unsplash License",
+    "author": "Marcus Lenk",
+    "page": "https://unsplash.com/photos/AcDKp9TrzMc",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/marina-orange-sunset.jpg",
+    "tags": [
+      "marina",
+      "boats",
+      "sunset",
+      "skyline"
+    ],
+    "title": "Marina with boats under an orange sunset",
+    "license": "Unsplash License",
+    "author": "Marianna Smiley",
+    "page": "https://unsplash.com/photos/E94Bz4Zcgns",
+    "source": "unsplash"
   }
 ]
