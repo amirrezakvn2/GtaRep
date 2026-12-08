@@ -43,7 +43,11 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
    **Pictures:** give every slide except the follow slide a `"photo"` (absolute path). Pick from
    `assets/photos/library.json` by tags that match the slide (driving tip → highway, money → night city, map or
    nature → mangrove/keys, hype → palms/sunset). Don't use the same photo twice in one reel, and avoid the photos
-   used in the previous slot. To add a new photo: `python3 tools/photos.py "<generic query>" <scratch dir> --n 4`
+   used in the previous slot. **Prefer fresh Unsplash photos** that fit each slide's story: `mcp__Unsplash__search_photos`
+   (short query, `orientation: "portrait"`, `plus: "none"` = free photos only, `content_filter: "high"`), preview the
+   `urls.small` thumbnails with curl + Read, and only for the photos you keep call `mcp__Unsplash__download_asset`
+   (this records the download, as Unsplash requires) and download that URL with `&w=1600`. Add each kept photo to the
+   library with `"license": "Unsplash License"`, author and page. Fallback (Unsplash down): `python3 tools/photos.py "<generic query>" <scratch dir> --n 4`
    (public domain / CC0 only), look at each one with Read, and keep only generic scenes with no people, no logos or
    brand names, no signs or text, no GTA / Rockstar art or screenshots and nothing grim. Save a kept photo as
    `assets/photos/<name>.jpg` (max 1600 px), add it to `library.json` with its tags, title, license and page, and
