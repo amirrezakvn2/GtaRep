@@ -1,214 +1,255 @@
 [
- {
-  "file": "assets/photos/miami-marina-night.jpg",
-  "tags": [
-   "night",
-   "skyline",
-   "water",
-   "miami"
-  ],
-  "title": "File:Marina and city skyline at night, Miami Beach, Florida.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3AMarina_and_city_skyline_at_night%2C_Miami_Beach%2C_Florida.jpg"
- },
- {
-  "file": "assets/photos/palm-road-sunset.jpg",
-  "tags": [
-   "palms",
-   "road",
-   "sunset",
-   "driving"
-  ],
-  "title": "File:Palm tree boulevard (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3APalm_tree_boulevard_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/palms-pink-sunset.jpg",
-  "tags": [
-   "palms",
-   "sunset",
-   "beach",
-   "hype"
-  ],
-  "title": "File:Palm trees and the ocean (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3APalm_trees_and_the_ocean_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/coast-day.jpg",
-  "tags": [
-   "ocean",
-   "coast",
-   "day",
-   "boats"
-  ],
-  "title": "File:Rectangular white modern houses, city in the distance, speedboat, cliffs, islands, rocky shore, gray sandy beach, blue Pacific Ocean, South Mazatlan, Sinaloa, Mexico (3527392555).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ARectangular_white_modern_houses%2C_city_in_the_distance%2C_speedboat%2C_cliffs%2C_islands%2C_rocky_shore%2C_gray_sandy_beach%2C_blue_Pacific_Ocean%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico_%283527392555%29.jpg"
- },
- {
-  "file": "assets/photos/beach-palm-sunset.jpg",
-  "tags": [
-   "beach",
-   "palms",
-   "sunset",
-   "keys"
-  ],
-  "title": "File:Sand beach at sunset 1 (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ASand_beach_at_sunset_1_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/south-beach-palms.jpg",
-  "tags": [
-   "beach",
-   "palms",
-   "day",
-   "miami"
-  ],
-  "title": "File:South Beach palms (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ASouth_Beach_palms_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/highway-trails-dark.jpg",
-  "tags": [
-   "driving",
-   "night",
-   "cars",
-   "speed"
-  ],
-  "title": "File:Car trails on dual highway (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ACar_trails_on_dual_highway_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/highway-trails-lamps.jpg",
-  "tags": [
-   "driving",
-   "night",
-   "cars",
-   "speed"
-  ],
-  "title": "File:Highway light trains at night (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3AHighway_light_trains_at_night_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/highway-skyline-dusk.jpg",
-  "tags": [
-   "driving",
-   "skyline",
-   "dusk",
-   "city"
-  ],
-  "title": "File:Light trails on a suburban highway (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ALight_trails_on_a_suburban_highway_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/mangrove-aerial.jpg",
-  "tags": [
-   "swamp",
-   "florida",
-   "aerial",
-   "nature"
-  ],
-  "title": "File:Mangrove plants swamp in Florida.jpg",
-  "license": "Public domain",
-  "page": "https://commons.wikimedia.org/wiki/File%3AMangrove_plants_swamp_in_Florida.jpg"
- },
- {
-  "file": "assets/photos/night-city.jpg",
-  "tags": [
-   "night",
-   "city",
-   "neon",
-   "money"
-  ],
-  "title": "File:Night city traffic (Unsplash).jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ANight_city_traffic_%28Unsplash%29.jpg"
- },
- {
-  "file": "assets/photos/tropical-bay-aerial.jpg",
-  "tags": [
-   "island",
-   "aerial",
-   "water",
-   "keys"
-  ],
-  "title": "File:Ordovician Beach Resort - Aerial View - Isla Grande Panama.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3AOrdovician_Beach_Resort_-_Aerial_View_-_Isla_Grande_Panama.jpg"
- },
- {
-  "file": "assets/photos/mangrove-roots.jpg",
-  "tags": [
-   "swamp",
-   "nature",
-   "hidden"
-  ],
-  "title": "File:Roots of the mangrove swamp.jpg",
-  "license": "CC0",
-  "page": "https://commons.wikimedia.org/wiki/File%3ARoots_of_the_mangrove_swamp.jpg"
- },
- {
-  "file": "assets/photos/keyboard-dark.jpg",
-  "tags": [
-   "pc",
-   "tech",
-   "gaming",
-   "dark"
-  ],
-  "title": "Keyboard 0023",
-  "license": "Unsplash License",
-  "author": "shri",
-  "page": "https://unsplash.com/photos/a-close-up-of-a-black-electronic-device-on-a-table-3Ozm5eOVq_M",
-  "source": "unsplash"
- },
- {
-  "file": "assets/photos/palms-pink-teal-sky.jpg",
-  "tags": [
-   "palms",
-   "sunset",
-   "hype",
-   "day"
-  ],
-  "title": "Palm trees against pink cloudy sky",
-  "license": "Unsplash License",
-  "author": "Roberto Nickson",
-  "page": "https://unsplash.com/photos/palm-trees-against-pink-cloudy-sky-wbIw84HTI8w",
-  "source": "unsplash"
- },
- {
-  "file": "assets/photos/snow-palm-beach.jpg",
-  "tags": [
-   "snow",
-   "weather",
-   "beach",
-   "palms"
-  ],
-  "title": "Snowy bicycles on beach",
-  "license": "Unsplash License",
-  "author": "Esra Afsar",
-  "page": "https://unsplash.com/photos/snowy-yellow-bicycles-on-beach-in-buyukcekmece-hfME3EqAvRc",
-  "source": "unsplash"
- },
- {
-  "file": "assets/photos/miami-causeway-night.jpg",
-  "tags": [
-   "night",
-   "miami",
-   "driving",
-   "city",
-   "future"
-  ],
-  "title": "MacArthur Causeway in Miami",
-  "license": "Unsplash License",
-  "author": "TROY ALLEN",
-  "page": "https://unsplash.com/photos/nighttime-traffic-flows-across-a-city-bridge-MaMf54rc1JA",
-  "source": "unsplash"
- }
+  {
+    "file": "assets/photos/miami-marina-night.jpg",
+    "tags": [
+      "night",
+      "skyline",
+      "water",
+      "miami"
+    ],
+    "title": "File:Marina and city skyline at night, Miami Beach, Florida.jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMarina_and_city_skyline_at_night%2C_Miami_Beach%2C_Florida.jpg"
+  },
+  {
+    "file": "assets/photos/palm-road-sunset.jpg",
+    "tags": [
+      "palms",
+      "road",
+      "sunset",
+      "driving"
+    ],
+    "title": "File:Palm tree boulevard (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalm_tree_boulevard_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/palms-pink-sunset.jpg",
+    "tags": [
+      "palms",
+      "sunset",
+      "beach",
+      "hype"
+    ],
+    "title": "File:Palm trees and the ocean (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3APalm_trees_and_the_ocean_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/coast-day.jpg",
+    "tags": [
+      "ocean",
+      "coast",
+      "day",
+      "boats"
+    ],
+    "title": "File:Rectangular white modern houses, city in the distance, speedboat, cliffs, islands, rocky shore, gray sandy beach, blue Pacific Ocean, South Mazatlan, Sinaloa, Mexico (3527392555).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARectangular_white_modern_houses%2C_city_in_the_distance%2C_speedboat%2C_cliffs%2C_islands%2C_rocky_shore%2C_gray_sandy_beach%2C_blue_Pacific_Ocean%2C_South_Mazatlan%2C_Sinaloa%2C_Mexico_%283527392555%29.jpg"
+  },
+  {
+    "file": "assets/photos/beach-palm-sunset.jpg",
+    "tags": [
+      "beach",
+      "palms",
+      "sunset",
+      "keys"
+    ],
+    "title": "File:Sand beach at sunset 1 (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASand_beach_at_sunset_1_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/south-beach-palms.jpg",
+    "tags": [
+      "beach",
+      "palms",
+      "day",
+      "miami"
+    ],
+    "title": "File:South Beach palms (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ASouth_Beach_palms_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/highway-trails-dark.jpg",
+    "tags": [
+      "driving",
+      "night",
+      "cars",
+      "speed"
+    ],
+    "title": "File:Car trails on dual highway (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACar_trails_on_dual_highway_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/highway-trails-lamps.jpg",
+    "tags": [
+      "driving",
+      "night",
+      "cars",
+      "speed"
+    ],
+    "title": "File:Highway light trains at night (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AHighway_light_trains_at_night_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/highway-skyline-dusk.jpg",
+    "tags": [
+      "driving",
+      "skyline",
+      "dusk",
+      "city"
+    ],
+    "title": "File:Light trails on a suburban highway (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALight_trails_on_a_suburban_highway_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/mangrove-aerial.jpg",
+    "tags": [
+      "swamp",
+      "florida",
+      "aerial",
+      "nature"
+    ],
+    "title": "File:Mangrove plants swamp in Florida.jpg",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMangrove_plants_swamp_in_Florida.jpg"
+  },
+  {
+    "file": "assets/photos/night-city.jpg",
+    "tags": [
+      "night",
+      "city",
+      "neon",
+      "money"
+    ],
+    "title": "File:Night city traffic (Unsplash).jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ANight_city_traffic_%28Unsplash%29.jpg"
+  },
+  {
+    "file": "assets/photos/tropical-bay-aerial.jpg",
+    "tags": [
+      "island",
+      "aerial",
+      "water",
+      "keys"
+    ],
+    "title": "File:Ordovician Beach Resort - Aerial View - Isla Grande Panama.jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOrdovician_Beach_Resort_-_Aerial_View_-_Isla_Grande_Panama.jpg"
+  },
+  {
+    "file": "assets/photos/mangrove-roots.jpg",
+    "tags": [
+      "swamp",
+      "nature",
+      "hidden"
+    ],
+    "title": "File:Roots of the mangrove swamp.jpg",
+    "license": "CC0",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARoots_of_the_mangrove_swamp.jpg"
+  },
+  {
+    "file": "assets/photos/keyboard-dark.jpg",
+    "tags": [
+      "pc",
+      "tech",
+      "gaming",
+      "dark"
+    ],
+    "title": "Keyboard 0023",
+    "license": "Unsplash License",
+    "author": "shri",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-black-electronic-device-on-a-table-3Ozm5eOVq_M",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/palms-pink-teal-sky.jpg",
+    "tags": [
+      "palms",
+      "sunset",
+      "hype",
+      "day"
+    ],
+    "title": "Palm trees against pink cloudy sky",
+    "license": "Unsplash License",
+    "author": "Roberto Nickson",
+    "page": "https://unsplash.com/photos/palm-trees-against-pink-cloudy-sky-wbIw84HTI8w",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/snow-palm-beach.jpg",
+    "tags": [
+      "snow",
+      "weather",
+      "beach",
+      "palms"
+    ],
+    "title": "Snowy bicycles on beach",
+    "license": "Unsplash License",
+    "author": "Esra Afsar",
+    "page": "https://unsplash.com/photos/snowy-yellow-bicycles-on-beach-in-buyukcekmece-hfME3EqAvRc",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/miami-causeway-night.jpg",
+    "tags": [
+      "night",
+      "miami",
+      "driving",
+      "city",
+      "future"
+    ],
+    "title": "MacArthur Causeway in Miami",
+    "license": "Unsplash License",
+    "author": "TROY ALLEN",
+    "page": "https://unsplash.com/photos/nighttime-traffic-flows-across-a-city-bridge-MaMf54rc1JA",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/palms-golden-pink-sky.jpg",
+    "tags": [
+      "palms",
+      "sunset",
+      "hype",
+      "bright"
+    ],
+    "title": "Coconut palms at golden hour, pink sky",
+    "license": "Unsplash License",
+    "author": "Jordan McQueen",
+    "page": "https://unsplash.com/photos/u9tAl8WR3DI",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/neon-controller-sign.jpg",
+    "tags": [
+      "gaming",
+      "update",
+      "neon",
+      "tech"
+    ],
+    "title": "Neon sign of a game controller",
+    "license": "Unsplash License",
+    "author": "Yasmin Dangor",
+    "page": "https://unsplash.com/photos/wgwogJA4WSI",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/trophy-on-grass.jpg",
+    "tags": [
+      "award",
+      "trophy",
+      "winner"
+    ],
+    "title": "Small trophy on a grass field",
+    "license": "Unsplash License",
+    "author": "Ezequiel Garrido",
+    "page": "https://unsplash.com/photos/E_OVdx3dbnU",
+    "source": "unsplash"
+  }
 ]
