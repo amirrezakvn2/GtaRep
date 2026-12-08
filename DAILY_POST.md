@@ -53,11 +53,13 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
    `assets/photos/<name>.jpg` (max 1600 px), add it to `library.json` with its tags, title, license and page, and
    commit it with the media (do not delete library photos in the clean-up step).
    Run `python3 tools/render.py media/YYYY-MM-DD-<slot>/spec.json media/YYYY-MM-DD-<slot>/`.
-   Look at one `slide_NN.jpg` with Read to check the text fits. Delete the `slide_NN.jpg` files before committing
-   (keep `spec.json`, `reel.mp4`, `cover.jpg`).
-6. **Host.** Commit `media/YYYY-MM-DD-<slot>/` and push to this session's branch. Take the commit SHA (`git rev-parse HEAD`) and
-   build `https://cdn.jsdelivr.net/gh/amirrezakvn2/gtarep@<SHA>/media/YYYY-MM-DD-<slot>/reel.mp4` (and `cover.jpg`).
-   Check it with `curl -sI <url>`: it needs HTTP 200 and `content-type: video/mp4`. Retry for up to ~2 minutes if not.
+   Look at one `slide_NN.jpg` with Read to check the text fits. Delete the `slide_NN.jpg` files after checking them
+   (keep `reel.mp4` and `cover.jpg` for hosting).
+6. **Host.** Run `tools/host_media.sh media/YYYY-MM-DD-<slot>`. It force-pushes ONE parentless commit with only
+   `reel.mp4` and `cover.jpg` to the throwaway branch `media-host` (the videos never enter this branch's history;
+   `media/` is git-ignored) and prints the `reel=` jsDelivr URL pinned to that commit. Check it with `curl -sI <url>`:
+   it needs HTTP 200 and `content-type: video/mp4`. Retry for up to ~2 minutes if not. Never `git add` the media folder.
+   If you added new library photos, commit and push those (and only those) to this session's branch as usual.
 7. **Publish.** `mcp__Buffer__create_post` with:
    - `channelId` above, `schedulingType: "automatic"`, `mode: "shareNow"`
    - `assets: [{"video": {"url": "<reel url>", "metadata": {"thumbnailOffset": 1500}}}]`. The cover (thumbnail)
@@ -68,8 +70,9 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
 8. **Verify.** `mcp__Buffer__get_post` until the status is `sent` or `error` (check a few times over ~2 minutes).
    If it errors, report the error text; do not post twice.
 9. **Clean up.** Only after `get_post` shows status `sent` (never while `scheduled` or `sending`, and never after
-   `error`, so the files can be checked): `git rm -r media/YYYY-MM-DD-<slot>/`, commit "Remove posted media <date> <slot>"
-   and push. Instagram keeps its own copy once the post is sent, so the post is not affected.
+   `error`, so the files can be checked): `tools/host_media.sh --clear media/YYYY-MM-DD-<slot>`. It overwrites
+   `media-host` with a tiny placeholder (the old video becomes unreferenced and GitHub removes it) and deletes the
+   local folder. Instagram keeps its own copy once the post is sent, so the post is not affected.
 10. **Summary.** 2-4 lines: slot, topic, status, the Instagram link if Buffer returns one, and any problem.
 
 ## If something fails
