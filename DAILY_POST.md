@@ -67,23 +67,19 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
    `media/` is git-ignored) and prints the `reel=` jsDelivr URL pinned to that commit. Check it with `curl -sI <url>`:
    it needs HTTP 200 and `content-type: video/mp4`. Retry for up to ~2 minutes if not. Never `git add` the media folder.
    If you added new library photos, commit and push those (and only those) to this session's branch as usual.
-7. **Publish as a REMINDER (the owner posts it as a Trial reel).** Buffer cannot set Instagram's "Trial" toggle,
-   so the post is NOT published automatically: Buffer sends the owner a phone notification, the owner opens it,
-   Instagram opens with the video and caption ready, the owner turns on **Trial** and taps Share.
-   `mcp__Buffer__create_post` with:
-   - `channelId` above, `schedulingType: "notification"`, `mode: "shareNow"` (the reminder goes out right away)
+7. **Publish.** `mcp__Buffer__create_post` with:
+   - `channelId` above, `schedulingType: "automatic"`, `mode: "shareNow"`
    - `assets: [{"video": {"url": "<reel url>", "metadata": {"thumbnailOffset": 1500}}}]`. The cover (thumbnail)
      is always the FIRST slide: 1500 ms is inside slide 1, after its text has slid in.
    - `metadata: {"instagram": {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": false}}`
    - `text`: the Simple Steve caption (hook line, 2-5 short lines with labels, pineapple rating, one-word-answer
      question, `Stay simple. 🌴✌️`, blank line, 8-12 hashtags).
-8. **Verify.** `mcp__Buffer__get_post` a few times over ~2 minutes: the reminder is fine once it is no longer in
-   `error`. If it errors, report the error text; do not create a second post.
-9. **Clean up.** Do NOT run `--clear` right away: the owner still has to share the reel, and the video must stay
-   online until then. Delete only the local slide images. The next run's `tools/host_media.sh` overwrites
-   `media-host` with the new reel, which drops the old one, so the owner has until the next slot to share it.
+8. **Verify.** `mcp__Buffer__get_post` until the status is `sent` or `error` (check a few times over ~2 minutes).
+   If it errors with a media problem, retry ONCE with `mcp__Buffer__edit_post` (same postId, `mode: "shareNow"`);
+   never create a second post. Report any other error text.
+9. **Clean up.** Only after status `sent`: `tools/host_media.sh --clear media/YYYY-MM-DD-<slot>`. Never after an error.
    At the start of each run, delete any leftover local `media/` folders from earlier runs.
-10. **Summary.** 2-4 lines: slot, topic, that the reminder was sent (owner: open it, turn on Trial, Share), and any problem.
+10. **Summary.** 2-4 lines: slot, topic, status, the Instagram link if Buffer returns one, and any problem.
 
 ## If something fails
 - Push or jsDelivr fails: do not post a silent image instead. Report it.
