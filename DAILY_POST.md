@@ -12,6 +12,12 @@ The scheduled runs follow this file. Three posts per day, each a VIDEO reel with
 3. **23:47 — TIPS & HINTS reel.** Hook slide, 3-5 NEW tips (beginner, money, hidden spots, driving, settings) from
    reputable guides, tagged TIP, then the follow slide.
 A very fresh verified news item (last 1-2 hours, not covered yet) may lead any slot as the hook.
+**Every reel, in every slot, has at least ONE hidden hint**: a slide tagged `HIDDEN` with a feature or trick the game
+does not tell you (like "Let the car drive": cinematic camera turns on auto-drive). It must come from a reputable
+guide read in this run (quote the source to yourself), be new (not in the last 30 captions or earlier slots today) and
+be short and doable: title = the action in 3-5 words, body = the exact buttons (PS5 / Xbox) and what happens.
+In the Day-N and chart reels put it just before the follow slide; in the tips reel make it the best tip. In the caption
+give it its own line: `🤫 HIDDEN: ...`.
 
 ## Fixed IDs
 - Buffer organization: "My organization", `6b1451094c8fb267f2b6f928`
@@ -37,7 +43,8 @@ Ignore that skill's Supermetrics publishing, `gta_news026` account and Project r
 4. **Hook.** Score the first slide title: `python3 <skill dir>/scripts/hookscore.py --hook "<title>"` and rewrite it
    if WEAK (up to 3 tries).
 5. **Render.** Write `media/YYYY-MM-DD-<slot>/spec.json` (slot = day, chart or tips) (format in the docstring of `tools/render.py`): hook slide,
-   2-4 content slides (a `big` day-number slide, `chart` slides with verified numbers, tagged news/tip slides),
+   2-4 content slides (a `big` day-number slide, `chart` slides with verified numbers, tagged news/tip slides,
+   and always one `HIDDEN` hint slide),
    then the follow slide `{"title":"Follow for more GTA 6 news","body":"Stay simple."}`.
    No emoji on slides. Titles under ~8 words, bodies under ~30 words.
    **Pictures:** give every slide except the follow slide a `"photo"` (absolute path). Pick from

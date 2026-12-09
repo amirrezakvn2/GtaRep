@@ -17,7 +17,7 @@ spec.json:
 }
 "photo" (optional, any slide): full-screen photo background with a slow zoom, from tools/photos.py
 (public domain / CC0 only, generic scenes, checked by eye: no people, logos, GTA art or screenshots).
-Tags: CONFIRMED, RUMOR, LEAK, VIRAL, REPORTED, TIP, MEME. No emoji on slides (the font has none).
+Tags: CONFIRMED, RUMOR, LEAK, VIRAL, REPORTED, TIP, MEME, HIDDEN (a hidden hint the game does not tell you). No emoji on slides (the font has none).
 
 Outputs in OUT_DIR: reel.mp4, cover.jpg (first slide still), slide_NN.jpg.
 Graphics are drawn from scratch: no logos, art, screenshots or characters.
@@ -47,6 +47,7 @@ TAG_COLORS = {
     "REPORTED": (160, 120, 255),
     "TIP": (0, 230, 180),
     "MEME": (255, 90, 200),
+    "HIDDEN": (255, 200, 60),
 }
 
 
