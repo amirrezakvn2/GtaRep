@@ -294,5 +294,48 @@
     "author": "Marianna Smiley",
     "page": "https://unsplash.com/photos/E94Bz4Zcgns",
     "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/neon-palm-controller.jpg",
+    "tags": [
+      "gaming",
+      "neon",
+      "palms",
+      "hype"
+    ],
+    "title": "Neon palm tree lamp and game controller",
+    "license": "Unsplash License",
+    "author": "Eugen",
+    "page": "https://unsplash.com/photos/green-and-yellow-neon-light-6jeEuSLSNsI",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/dock-sunset.jpg",
+    "tags": [
+      "dock",
+      "sunset",
+      "water",
+      "calm",
+      "hidden"
+    ],
+    "title": "Wooden dock at sunset",
+    "license": "Unsplash License",
+    "author": "Dave Hoefler",
+    "page": "https://unsplash.com/photos/brown-wooden-dock-on-sea-during-sunset-ZueEQBEPQ6M",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/die-dark-red.jpg",
+    "tags": [
+      "dice",
+      "odds",
+      "bet",
+      "dark"
+    ],
+    "title": "Single die on dark red fabric",
+    "license": "Unsplash License",
+    "author": "Joel Abraham",
+    "page": "https://unsplash.com/photos/white-and-black-dice-on-red-textile-8RRYJg26Wr4",
+    "source": "unsplash"
   }
 ]
