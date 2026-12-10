@@ -337,5 +337,33 @@
     "author": "Joel Abraham",
     "page": "https://unsplash.com/photos/white-and-black-dice-on-red-textile-8RRYJg26Wr4",
     "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/speedometer-blue.jpg",
+    "tags": [
+      "driving",
+      "speed",
+      "car",
+      "night"
+    ],
+    "title": "Glowing car speedometer",
+    "license": "Unsplash License",
+    "author": "Vadym Kudriavtsev",
+    "page": "https://unsplash.com/photos/a-close-up-of-a-speedometer-in-a-car-ABnmOX6J0FQ",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/car-interior-desert-road.jpg",
+    "tags": [
+      "driving",
+      "car",
+      "road",
+      "passenger"
+    ],
+    "title": "Empty road seen from inside a car",
+    "license": "Unsplash License",
+    "author": "Newpowa",
+    "page": "https://unsplash.com/photos/a-view-of-a-desert-road-from-inside-a-car-AiDzwkdaR58",
+    "source": "unsplash"
   }
 ]
