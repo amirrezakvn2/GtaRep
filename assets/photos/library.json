@@ -365,5 +365,33 @@
     "author": "Newpowa",
     "page": "https://unsplash.com/photos/a-view-of-a-desert-road-from-inside-a-car-AiDzwkdaR58",
     "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/stage-confetti-red.jpg",
+    "tags": [
+      "award",
+      "stage",
+      "party",
+      "hype"
+    ],
+    "title": "Stage lights with gold confetti",
+    "license": "Unsplash License",
+    "author": "Jonas Jaeken",
+    "page": "https://unsplash.com/photos/red-stage-lights-with-gold-confetti-WY1AqSH4dUQ",
+    "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/gold-bokeh.jpg",
+    "tags": [
+      "award",
+      "gold",
+      "lights",
+      "abstract"
+    ],
+    "title": "Golden bokeh lights",
+    "license": "Unsplash License",
+    "author": "Cole Freeman",
+    "page": "https://unsplash.com/photos/yellow-lights-in-black-background-v71-FN-r-E0",
+    "source": "unsplash"
   }
 ]
