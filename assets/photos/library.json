@@ -393,5 +393,20 @@
     "author": "Cole Freeman",
     "page": "https://unsplash.com/photos/yellow-lights-in-black-background-v71-FN-r-E0",
     "source": "unsplash"
+  },
+  {
+    "file": "assets/photos/city-bokeh-teal-red.jpg",
+    "tags": [
+      "night",
+      "city",
+      "police",
+      "lights",
+      "abstract"
+    ],
+    "title": "Teal and red city lights out of focus",
+    "license": "Unsplash License",
+    "author": "Tegar Oakley",
+    "page": "https://unsplash.com/photos/a-group-of-lights-weF5LdnAFro",
+    "source": "unsplash"
   }
 ]
